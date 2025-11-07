@@ -1,0 +1,3 @@
+Атака вверх Upward Attack
+Атака вниз Downward Attack
+Атака влево и вправо Left and Right Attack
